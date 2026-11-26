@@ -1,0 +1,33 @@
+{
+  "table": [
+    {
+      "variant": "Day 10 ML Baseline (TF-IDF + LogReg)",
+      "accuracy": 0.94,
+      "macro_f1": 0.9373,
+      "cost_per_1k": 0.0,
+      "p95_ms": 1.952,
+      "errors": 0,
+      "failure_rate": 0.0
+    },
+    {
+      "variant": "LLM Zero-Shot (qwen/qwen3.8-27b)",
+      "accuracy": 0.745,
+      "macro_f1": 0.7814,
+      "cost_per_1k": 0.1651,
+      "p95_ms": 2708.1,
+      "errors": 0,
+      "failure_rate": 0.0
+    },
+    {
+      "variant": "LLM Few-Shot (qwen/qwen3.8-27b)",
+      "accuracy": 0.915,
+      "macro_f1": 0.9132,
+      "cost_per_1k": 0.2484,
+      "p95_ms": 2668.5,
+      "errors": 0,
+      "failure_rate": 0.0
+    }
+  ],
+  "repeat_consistency_pct": 100.0,
+  "recommendation": "Recommendation: Use Day 10 ML Baseline on this test set (0.9400 Acc, 0.9373 Macro-F1, $0.0000/1k, 1.95 ms p95) over LLM Few-Shot (qwen/qwen3.8-27b) (0.9150 Acc, 0.9132 Macro-F1, $0.2484/1k, 2668.5 ms p95). Trade-off: supervised TF-IDF + LogReg wins on recurring templates at zero API cost and sub-2ms latency."
+}
